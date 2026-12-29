@@ -1,0 +1,10 @@
+# versions used for the paper (Python 3.13): numpy 2.5, scipy 1.18, torch 2.15, cvxpy 1.9, clarabel 0.11, scikit-learn 1.9, matplotlib 3.11
+numpy
+scipy
+torch
+cvxpy
+clarabel
+scikit-learn
+matplotlib
+# only for the two exact methods (a full licence is needed for the instances of the paper):
+# gurobipy

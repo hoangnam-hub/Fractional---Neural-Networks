@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository and the paper."
+title: "Neural Set Search: code, trained networks and results"
+authors:
+  - family-names: Nguyen
+    given-names: Hoang Nam
+    orcid: "https://orcid.org/0000-0001-7743-0779"
+    affiliation: "University of Science, Vietnam National University, Ho Chi Minh City"
+repository-code: "https://github.com/hoangnam-hub/Fractional---Neural-Networks"
+license: MIT
+version: "1.0"
+date-released: 2026-12-29

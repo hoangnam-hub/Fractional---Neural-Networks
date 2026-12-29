@@ -1,0 +1,464 @@
+column,ticker,company
+0,A,Agilent Technologies
+1,AAL,American Airlines Gp
+2,AAP,Advance Auto Parts Inc
+3,AAPL,Apple Inc
+4,ABC,Amerisourcebergen Corp
+5,ABMD,Abiomed Inc
+6,ABT,Abbott Laboratories
+7,ACN,Accenture Plc
+8,ADBE,Adobe Systems Inc
+9,ADI,Analog Devices
+10,ADM,Archer Daniels Midland
+11,ADP,Automatic Data Procs
+12,ADSK,Autodesk Inc
+13,AEE,Ameren Corp
+14,AEP,American Electric Power Company
+15,AES,The Aes Corp
+16,AFL,Aflac Inc
+17,AIG,American International Group
+18,AIZ,Assurant Inc
+19,AJG,Arthur J. Gallagher & Company
+20,AKAM,Akamai Technologies
+21,ALB,Albemarle Corp
+22,ALGN,Align Technology
+23,ALK,Alaska Air Group
+24,ALL,Allstate Corp
+25,AMAT,Applied Materials
+26,AMCR,Amcor Plc
+27,AMD,Adv Micro Devices
+28,AME,Ametek Inc
+29,AMGN,Amgen Inc
+30,AMP,Ameriprise Financial Services
+31,AMT,American Tower Corp
+32,AMZN,Amazon.com Inc
+33,ANSS,Ansys Inc
+34,AON,AON Plc
+35,AOS,Smith A.O. Corp
+36,APA,Apa Corp
+37,APD,Air Products and Chemicals
+38,APH,Amphenol Corp
+39,APTV,Aptiv Plc
+40,ARE,Alexandria Real Estate Equities
+41,ATO,Atmos Energy Corp
+42,ATVI,Activision Blizzard
+43,AVB,Avalonbay Communities
+44,AVGO,Broadcom Ltd
+45,AVY,Avery Dennison Corp
+46,AWK,American Water Works
+47,AXP,American Express Company
+48,AZO,Autozone
+49,BA,Boeing Company
+50,BAC,Bank of America Corp
+51,BALL,Ball Corporation
+52,BAX,Baxter International Inc
+53,BBWI,Bath & Body Works Inc
+54,BBY,Best Buy Company
+55,BDX,Becton Dickinson and Company
+56,BEN,Franklin Resources
+57,BF-B,Brown Forman Inc
+58,BIIB,Biogen Inc
+59,BIO,Bio-Rad Laboratories
+60,BK,Bank of New York Mellon Corp
+61,BKNG,Booking Holdings Inc
+62,BKR,Baker Hughes A Ge Co. Cl A
+63,BLK,Blackrock Inc
+64,BMY,Bristol-Myers Squibb Company
+65,BR,Broadridge Financial Solutions Llc
+66,BRK.B,Berkshire Hathaway Cl B
+67,BRO,Brown & Brown
+68,BSX,Boston Scientific Corp
+69,BWA,Borgwarner Inc
+70,BXP,Boston Properties
+71,C,Citigroup Inc
+72,CAG,Conagra Brands Inc
+73,CAH,Cardinal Health
+74,CAT,Caterpillar Inc
+75,CB,Chubb Ltd
+76,CBOE,CBOE Global Markets Inc
+77,CBRE,CBRE Group Inc
+78,CCI,Crown Castle Inc
+79,CCL,Carnival Corp
+80,CDNS,Cadence Design Sys
+81,CE,Celanese Corp
+82,CF,Cf Industries Holdings
+83,CHD,Church & Dwight Company
+84,CHRW,C.H. Robinson Ww
+85,CHTR,Charter Communicatio
+86,CI,Cigna Corp
+87,CINF,Cincinnati Financial
+88,CL,Colgate-Palmolive Company
+89,CLX,Clorox Company
+90,CMA,Comerica Inc
+91,CMCSA,Comcast Corp A
+92,CME,CME Group Inc
+93,CMG,Chipotle Mexican Grill
+94,CMI,Cummins Inc
+95,CMS,Cms Energy Corp
+96,CNC,Centene Corp
+97,CNP,Centerpoint Energy Inc
+98,COF,Capital One Financial Corp
+99,COO,Cooper Companies
+100,COP,Conocophillips
+101,COST,Costco Wholesale
+102,CPB,Campbell Soup Company
+103,CPRT,Copart Inc
+104,CPT,Camden Property Trust
+105,CRL,Charles River Laboratories Intl
+106,CRM,Salesforce Inc
+107,CSCO,Cisco Systems Inc
+108,CSGP,Costar Group Inc
+109,CSX,CSX Corp
+110,CTAS,Cintas Corp
+111,CTRA,Coterra Energy Inc
+112,CTSH,Cognizant Tech Sol
+113,CVS,CVS Corp
+114,CVX,Chevron Corp
+115,D,Dominion Resources
+116,DAL,Delta Air Lines Inc
+117,DD,Dupont Denemours Inc
+118,DE,Deere & Company
+119,DFS,Discover Financial Services
+120,DG,Dollar General Corp
+121,DGX,Quest Diagnostics Inc
+122,DHI,D.R. Horton
+123,DHR,Danaher Corp
+124,DIS,Walt Disney Company
+125,DISH,Dish Network Corp
+126,DLR,Digital Realty Trust
+127,DLTR,Dollar Tree Inc
+128,DOV,Dover Corp
+129,DPZ,Domino's Pizza Inc
+130,DRI,Darden Restaurants
+131,DTE,Dte Energy Company
+132,DUK,Duke Energy Corp
+133,DVA,Davita Healthcare Partners Inc
+134,DVN,Devon Energy Corp
+135,DXC,Dxc Technology Company
+136,DXCM,Dexcom Inc
+137,EA,Electronic Arts Inc
+138,EBAY,Ebay Inc
+139,ECL,Ecolab Inc
+140,ED,Consolidated Edison Company
+141,EFX,Equifax Inc
+142,EIX,Edison International
+143,EL,Estee Lauder Companies
+144,ELV,Elevance Health Inc
+145,EMN,Eastman Chemical Company
+146,EMR,Emerson Electric Company
+147,ENPH,Enphase Energy Inc
+148,EOG,Eog Resources
+149,EPAM,Epam Systems Inc
+150,EQIX,Equinix Inc
+151,EQR,Equity Residential
+152,EQT,Eqt Corp
+153,ES,Eversource Energy
+154,ESS,Essex Property Trust
+155,ETN,Eaton Corp
+156,ETR,Entergy Corp
+157,EVRG,Evergy Inc
+158,EW,Edwards Lifesciences Corp
+159,EXC,Exelon Corp
+160,EXPD,Expeditors Intl
+161,EXPE,Expedia Group Inc
+162,EXR,Extra Space Storage Inc
+163,F,Ford Motor Company
+164,FAST,Fastenal Company
+165,FBHS,Fortune Brands Home & Security
+166,FCX,Freeport-Mcmoran Inc
+167,FDS,Factset Research Systems Inc
+168,FDX,Fedex Corp
+169,FE,Firstenergy Corp
+170,FFIV,F5 Inc
+171,FIS,Fidelity National Information Services
+172,FISV,Fiserv Inc
+173,FITB,Fifth Third Bancorp
+174,FLT,Fleetcor Technologies
+175,FMC,FMC Corp
+176,FRC,First Republic Bank
+177,FRT,Federal Realty Investment Trust
+178,FTNT,Fortinet Inc
+179,GD,General Dynamics Corp
+180,GE,General Electric Company
+181,GILD,Gilead Sciences Inc
+182,GIS,General Mills
+183,GL,Globe Life Inc
+184,GLW,Corning Inc
+185,GM,General Motors Company
+186,GNRC,Generac Holdings Inc
+187,GOOG,Alphabet Cl C
+188,GOOGL,Alphabet Cl A
+189,GPC,Genuine Parts Company
+190,GPN,Global Payments Inc
+191,GRMN,Garmin Ltd
+192,GS,Goldman Sachs Group
+193,GWW,W.W. Grainger
+194,HAL,Halliburton Company
+195,HAS,Hasbro Inc
+196,HBAN,Huntington Bcshs
+197,HCA,Hca Holdings Inc
+198,HD,Home Depot
+199,HES,Hess Corp
+200,HIG,Hartford Financial Services Group
+201,HII,Huntington Ingalls Industries
+202,HOLX,Hologic Inc
+203,HON,Honeywell International Inc
+204,HPQ,Hp Inc
+205,HRL,Hormel Foods Corp
+206,HSIC,Henry Schein Inc
+207,HST,Host Marriott Financial Trust
+208,HSY,Hershey Foods Corp
+209,HUM,Humana Inc
+210,HWM,Howmet Aerospace Inc
+211,IBM,International Business Machines
+212,ICE,Intercontinental Exchange
+213,IDXX,Idexx Laboratories
+214,IEX,Idex Corp
+215,IFF,International Flavors & Fragrances
+216,ILMN,Illumina Inc
+217,INCY,Incyte Corp
+218,INTC,Intel Corp
+219,INTU,Intuit Inc
+220,IP,International Paper Company
+221,IPG,Interpublic Group of Companies
+222,IRM,Iron Mountain Inc
+223,ISRG,Intuitive Surg Inc
+224,IT,Gartner Inc
+225,ITW,Illinois Tool Works Inc
+226,IVZ,Invesco Plc
+227,J,Jacobs Engineering Group Inc
+228,JBHT,J B Hunt Transport
+229,JCI,Johnson Controls Intl
+230,JKHY,Jack Henry & Assoc
+231,JNJ,Johnson & Johnson
+232,JNPR,Juniper Networks
+233,JPM,JP Morgan Chase & Company
+234,K,Kellogg Company
+235,KDP,Keurig Dr Pepper Inc
+236,KEY,Keycorp
+237,KIM,Kimco Realty Corp
+238,KLAC,K L A-Tencor Corp
+239,KMB,Kimberly-Clark Corp
+240,KMI,Kinder Morgan
+241,KMX,Carmax Inc
+242,KO,Coca-Cola Company
+243,KR,Kroger Company
+244,L,Loews Corp
+245,LDOS,Leidos Holdings Inc
+246,LEN,Lennar Corp
+247,LH,Laboratory Corp of America Holdings
+248,LHX,L3Harris Technologies Inc
+249,LIN,Linde Plc
+250,LKQ,LKQ Corp
+251,LLY,Eli Lilly and Company
+252,LMT,Lockheed Martin Corp
+253,LNC,Lincoln National Corp
+254,LNT,Alliant Energy Corp
+255,LOW,Lowe's Companies
+256,LRCX,Lam Research Corp
+257,LUMN,Centurylink
+258,LUV,Southwest Airlines Company
+259,LVS,Las Vegas Sands
+260,LYB,Lyondellbasell Industries NV
+261,LYV,Live Nation Entertainment
+262,MA,Mastercard Inc
+263,MAA,Mid-America Apartment Communities
+264,MAR,Marriot Int Cl A
+265,MAS,Masco Corp
+266,MCD,McDonald's Corp
+267,MCHP,Microchip Technology
+268,MCK,Mckesson Corp
+269,MCO,Moody's Corp
+270,MDLZ,Mondelez Intl Inc
+271,MDT,Medtronic Inc
+272,MET,Metlife Inc
+273,META,Meta Platforms Inc
+274,MGM,MGM Resorts International
+275,MHK,Mohawk Industries
+276,MKC,Mccormick & Company
+277,MKTX,Marketaxess Holdings
+278,MLM,Martin Marietta Materials
+279,MMC,Marsh & Mclennan Companies
+280,MMM,3M Company
+281,MNST,Monster Beverage Cp
+282,MO,Altria Group
+283,MOH,Molina Healthcare Inc
+284,MOS,Mosaic Company
+285,MPC,Marathon Petroleum Corp
+286,MPWR,Monolithic Power Sys
+287,MRK,Merck & Company
+288,MRO,Marathon Oil Corp
+289,MS,Morgan Stanley
+290,MSCI,MSCI Inc
+291,MSFT,Microsoft Corp
+292,MSI,Motorola Solutions
+293,MTB,M&T Bank Corp
+294,MTCH,Match Group Inc
+295,MTD,Mettler-Toledo International
+296,MU,Micron Technology
+297,NDAQ,Nasdaq Inc
+298,NDSN,Nordson Corp
+299,NEE,Nextera Energy
+300,NEM,Newmont Mining Corp
+301,NFLX,Netflix Inc
+302,NI,NiSource Inc
+303,NKE,Nike Inc
+304,NLOK,Nortonlifelock Inc
+305,NOC,Northrop Grumman Corp
+306,NOW,Servicenow Inc
+307,NRG,NRG Energy
+308,NSC,Norfolk Southern Corp
+309,NTAP,Netapp Inc
+310,NTRS,Northern Trust Corp
+311,NUE,Nucor Corp
+312,NVDA,Nvidia Corp
+313,NVR,NVR Inc
+314,NWL,Newell Rubbermaid Inc
+315,NXPI,Nxp Semiconductors
+316,O,Realty Income Corp
+317,ODFL,Old Dominion Freight Line Inc
+318,OKE,Oneok Inc
+319,OMC,Omnicom Group Inc
+320,ON,On Semiconductor
+321,ORCL,Oracle Corp
+322,ORLY,O'Reilly Automotive
+323,OXY,Occidental Petroleum Corp
+324,PARA,Paramount Global Cl B
+325,PAYX,Paychex Inc
+326,PCAR,Paccar Inc
+327,PCG,Pacific Gas & Electric Company
+328,PEAK,Healthpeak Properties Inc
+329,PEG,Public Service Enterprise Group Inc
+330,PEP,Pepsico Inc
+331,PFE,Pfizer Inc
+332,PFG,Principal Financial Group Inc
+333,PG,Procter & Gamble Company
+334,PGR,Progressive Corp
+335,PH,Parker-Hannifin Corp
+336,PHM,Pultegroup
+337,PKG,Packaging Corp of America
+338,PKI,Perkinelmer
+339,PLD,Prologis Inc
+340,PM,Philip Morris International Inc
+341,PNC,PNC Bank
+342,PNR,Pentair Ltd
+343,PNW,Pinnacle West Capital Corp
+344,POOL,Pool Corp
+345,PPG,PPG Industries
+346,PPL,PPL Corp
+347,PRU,Prudential Financial Inc
+348,PSA,Public Storage
+349,PSX,Phillips 66
+350,PTC,Ptc Inc
+351,PWR,Quanta Services
+352,PXD,Pioneer Natural Resources Company
+353,QCOM,Qualcomm Inc
+354,RCL,Royal Caribbean Cruises Ltd
+355,RE,Everest Re Group
+356,REG,Regency Centers Corp
+357,REGN,Regeneron Pharmaceuticals
+358,RF,Regions Financial Corp
+359,RHI,Robert Half International Inc
+360,RJF,Raymond James Financial
+361,RL,Ralph Lauren Corp
+362,RMD,Resmed Inc
+363,ROK,Rockwell Automation Inc
+364,ROL,Rollins Inc
+365,ROP,Roper Industries
+366,ROST,Ross Stores Inc
+367,RSG,Republic Services
+368,RTX,Raytheon Technologies Corp
+369,SBAC,SBA Communications
+370,SBNY,Signature Bank
+371,SBUX,Starbucks Corp
+372,SCHW,The Charles Schwab Corp
+373,SEE,Sealed Air Corp
+374,SHW,Sherwin-Williams Company
+375,SIVB,Svb Financial Group
+376,SJM,J.M. Smucker Company
+377,SLB,Schlumberger N.V.
+378,SNA,Snap-On Inc
+379,SNPS,Synopsys Inc
+380,SO,Southern Company
+381,SPG,Simon Property Group
+382,SPGI,S&P Global Inc
+383,SRE,Sempra
+384,STE,Steris Corp
+385,STT,State Street Corp
+386,STX,Seagate Technology Hldgs Plc
+387,STZ,Constellation Brands Inc
+388,SWK,Stanley Black & Decker Inc
+389,SWKS,Skyworks Solutions
+390,SYK,Stryker Corp
+391,SYY,Sysco Corp
+392,T,AT&T Inc
+393,TAP,Molson Coors Brewing Company
+394,TDG,Transdigm Group Inc
+395,TDY,Teledyne Technologies Inc
+396,TECH,Bio-Techne Cp
+397,TEL,Te Connectivity Ltd
+398,TER,Teradyne Inc
+399,TFC,Truist Financial Corp
+400,TFX,Teleflex Inc
+401,TGT,Target Corp
+402,TJX,TJX Companies
+403,TMO,Thermo Fisher Scientific Inc
+404,TMUS,T-Mobile US
+405,TPR,Tapestry Inc
+406,TRGP,Targa Resources
+407,TRMB,Trimble Navigation
+408,TROW,T Rowe Price Group
+409,TRV,The Travelers Companies Inc
+410,TSCO,Tractor Supply Company
+411,TSLA,Tesla Inc
+412,TSN,Tyson Foods
+413,TT,Trane Technologies Plc
+414,TTWO,Take-Two Interactive
+415,TXN,Texas Instruments
+416,TXT,Textron Inc
+417,TYL,Tyler Technologies
+418,UAL,United Airlines Holdings Inc
+419,UDR,United Dominion Realty Trust
+420,UHS,Universal Health Services
+421,ULTA,Ulta Beauty Inc
+422,UNH,Unitedhealth Group Inc
+423,UNP,Union Pacific Corp
+424,UPS,United Parcel Service
+425,URI,United Rentals
+426,USB,U.S. Bancorp
+427,V,Visa Inc
+428,VFC,V.F. Corp
+429,VLO,Valero Energy Corp
+430,VMC,Vulcan Materials Company
+431,VNO,Vornado Realty Trust
+432,VRSK,Verisk Analytics Inc
+433,VRSN,Verisign Inc
+434,VRTX,Vertex Pharmaceutic
+435,VTR,Ventas Inc
+436,VTRS,Viatris Inc
+437,VZ,Verizon Communications Inc
+438,WAB,Wabtec Corp
+439,WAT,Waters Corp
+440,WBA,Walgreens Boots Alliance
+441,WBD,Discovery Inc Series A
+442,WDC,Western Digital Cp
+443,WEC,Wisconsin Energy Corp
+444,WELL,Welltower Inc
+445,WFC,Wells Fargo & Company
+446,WHR,Whirlpool Corp
+447,WM,Waste Management
+448,WMB,Williams Companies
+449,WMT,Walmart Inc
+450,WRB,W.R. Berkley Corp
+451,WST,West Pharmaceutical Services
+452,WTW,Willis Towers Watson Public Ltd CO
+453,WY,Weyerhaeuser Company
+454,WYNN,Wynn Resorts Ltd
+455,XEL,XCEL Energy Inc
+456,XOM,Exxon Mobil Corp
+457,XRAY,Dentsply Sirona Inc
+458,XYL,Xylem Inc
+459,YUM,Yum! Brands
+460,ZBH,Zimmer Biomet Holdings
+461,ZBRA,Zebra Technologies
+462,ZION,Zions Bancorp
