@@ -1,0 +1,17 @@
+{
+ "processor": "Intel Core i5-13450HX, 16 logical cores, 16 GB of memory",
+ "system": "Windows 11",
+ "bisection": {
+  "gurobi": "13.0.2",
+  "python": "3.13.9",
+  "threads": 16,
+  "seconds_per_program": 600.0,
+  "seconds_per_instance": 3600.0
+ },
+ "one_shot": {
+  "gurobi": "13.0.2",
+  "python": "3.14.6",
+  "threads": 16,
+  "seconds_per_instance": 3600.0
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "states": 776,
+ "different terms": {
+  "pairs": 0.07857183379757336,
+  "first": 0.26890034364261167
+ },
+ "first term, two seeds": {
+  "pairs": 0.08109120343107601,
+  "first": 0.19716494845360824
+ },
+ "second term, two seeds": {
+  "pairs": 0.07514684498070061,
+  "first": 0.19716494845360824
+ }
+}

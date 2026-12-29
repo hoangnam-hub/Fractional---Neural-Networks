@@ -1,0 +1,7 @@
+{
+ "instances": 60,
+ "with_negative_mean": 59,
+ "share_of_negative_means": 0.03837989417989419,
+ "equal_weights_feasible": 60,
+ "smallest_mean_return_of_a_decision": 0.010448433315919247
+}
